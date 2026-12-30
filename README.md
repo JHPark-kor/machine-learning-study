@@ -31,16 +31,16 @@ ML의 학습 원리를 익히고 분류·회귀·군집화 등 주요 모델을 
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 01. **최근접 이웃** | KNN Classification, KNN Regression | [`1-1.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/1-1.ipynb), [`3-1.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/3-1.ipynb) |
-| 02. **회귀** | Linear Regression, Ridge, Lasso | [`3-2.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/3-2.ipynb), [`3-3.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/3-3.ipynb) |
-| 03. **분류** | Logistic Regression, Sigmoid, Softmax | [`4-1.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/4-1.ipynb) |
-| 04. **확률적 경사 하강법** | SGDClassifier | [`4-2.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/4-2.ipynb) |
-| 05. **결정 트리, Tuning** | Decision Tree, Cross-Validation, Grid Search | [`5-1.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/5-1.ipynb), [`5-2.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/5-2.ipynb) |
-| 06. **앙상블** | Random Forest, Extra Trees, Gradient Boosting | [`5-3.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/5-3.ipynb) |
-| 07. **비지도학습** | K-Means, PCA | [`6-2.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/6-2.ipynb), [`6-3.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/6-3.ipynb) |
-| 08. **퍼셉트론** | Prediction, Loss, Weight Update | [`02_perceptron.ipynb`](%EB%8F%84%EC%84%9C/%EC%8B%A4%EB%AC%B4%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/02_perceptron.ipynb) |
-| 09. **신경망 기초** | Dense Layer, Softmax, Keras | [`7-1.ipynb`](%EB%8F%84%EC%84%9C/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/code/7-1.ipynb) |
-| 10. **문서 분류** | TF-IDF, Logistic Regression, Pipeline | [`text_analyze_classfication.ipynb`](%EB%8F%84%EC%84%9C/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EC%99%84%EB%B2%BD%EA%B0%80%EC%9D%B4%EB%93%9C/code/text_analyze_classfication.ipynb) |
+| 01. **최근접 이웃** | KNN Classification, KNN Regression | `1-1.ipynb`, `3-1.ipynb` |
+| 02. **회귀** | Linear Regression, Ridge, Lasso | `3-2.ipynb`, `3-3.ipynb` |
+| 03. **분류** | Logistic Regression, Sigmoid, Softmax | `4-1.ipynb` |
+| 04. **확률적 경사 하강법** | SGDClassifier | `4-2.ipynb` |
+| 05. **결정 트리, Tuning** | Decision Tree, Cross-Validation, Grid Search | `5-1.ipynb`, `5-2.ipynb` |
+| 06. **앙상블** | Random Forest, Extra Trees, Gradient Boosting | `5-3.ipynb` |
+| 07. **비지도학습** | K-Means, PCA | `6-2.ipynb`, `6-3.ipynb` |
+| 08. **퍼셉트론** | Prediction, Loss, Weight Update | `02_perceptron.ipynb` |
+| 09. **신경망 기초** | Dense Layer, Softmax, Keras | `7-1.ipynb` |
+| 10. **문서 분류** | TF-IDF, Logistic Regression, Pipeline | `text_analyze_classfication.ipynb` |
 
 [혼공머신러닝](도서/혼공머신러닝/code/) · [실무머신러닝](도서/실무머신러닝/code/) · [머신러닝완벽가이드](도서/머신러닝완벽가이드/code/)
 
@@ -48,9 +48,9 @@ ML의 학습 원리를 익히고 분류·회귀·군집화 등 주요 모델을 
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 11. **로지스틱 회귀** | Stratified K-Fold, ROC-AUC, Threshold | [`practice_LogisticRegression.ipynb`](%EC%8B%A4%EC%8A%B5/%EB%A1%9C%EC%A7%80%EC%8A%A4%ED%8B%B1%ED%9A%8C%EA%B7%80/practice_LogisticRegression.ipynb) |
-| 12. **랜덤 포레스트** | Permutation Importance, Partial Dependence | [`practice_randomforest.ipynb`](%EC%8B%A4%EC%8A%B5/%EB%9E%9C%EB%8D%A4%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8/code/practice_randomforest.ipynb) |
-| 13. **군집 수 선택** | Inertia, Silhouette Score, PCA | [`practice_kmeans.ipynb`](%EC%8B%A4%EC%8A%B5/KMeans/practice_kmeans.ipynb) |
+| 11. **로지스틱 회귀** | Stratified K-Fold, ROC-AUC, Threshold | `practice_LogisticRegression.ipynb` |
+| 12. **랜덤 포레스트** | Permutation Importance, Partial Dependence | `practice_randomforest.ipynb` |
+| 13. **군집 수 선택** | Inertia, Silhouette Score, PCA | `practice_kmeans.ipynb` |
 
 [모델별 실습 모음](실습/)
 
